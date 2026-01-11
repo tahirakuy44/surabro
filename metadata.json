@@ -1,0 +1,5 @@
+{
+  "name": "AI Text-to-Speech",
+  "description": "Convert text into studio-quality voice-overs using Gemini AI. Customize voice, style, speed, and language in seconds.",
+  "requestFramePermissions": []
+}
